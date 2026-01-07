@@ -1,0 +1,150 @@
+:root{
+    --background: #1b1b1b;
+    --darkGray: #222;
+    --lightGray: #5c5c5c;
+    --redYoutube: #f00;
+    --text: #fff;
+    --textInvert: #000;
+}
+body{
+    background-color: var(--background);
+}
+
+h1, h2, h3, h4, h5,h6{
+    margin: 0;
+    color: var(--redYoutube);
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+    border: 1px solid black;
+}
+
+
+.div1 {
+    grid-column: span 5 / span 5;
+    border: 1px solid black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.div1 nav .logo{
+    display: flex;
+    align-items: center;
+}
+
+.div1 nav .logo a img{
+    width: 150px;
+    background-color: var(--lightGray);
+    padding: 10px;
+    border-radius: 10px;
+}
+.div1 nav .search{
+    display: flex;
+    align-items: center;
+}
+.div1 nav .search .text{
+    background-color: var(--background);
+    color: var(--text);
+    border: 0.3px solid var(--lightGray);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-size: 16px;
+    padding: 10px;
+}
+.div1 nav .search .button{
+    background-color: var(--darkGray);
+    border: 0.3px solid var(--lightGray);
+    color: var(--text);
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.div1 nav .search .button2{
+    background-color: var(--darkGray);
+    border: 0.3px solid var(--lightGray);
+    color: var(--text);
+    font-size: 16px;
+    padding: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.div1 nav .links{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+}
+
+.div1 nav .links .link{
+    background-color: var(--darkGray);
+    border: 0.3px solid var(--lightGray);
+    color: var(--text);
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 20px;
+    margin-right:5px ;
+    text-decoration: none;
+}
+
+.div2 {
+    grid-row: span 4 / span 4;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    border: 1px solid black;
+}
+
+.div3 {
+    grid-column: span 4 / span 4;
+    grid-row: span 3 / span 3;
+    grid-column-start: 2;
+    grid-row-start: 2;
+    border: 1px solid black;
+
+}
+
+.div4 {
+    grid-column: span 4 / span 4;
+    grid-column-start: 2;
+    grid-row-start: 5;
+    border: 1px solid black;
+
+}
+
+.div5 {
+    grid-row: span 5 / span 5;
+    grid-column-start: 6;
+    grid-row-start: 1;
+    border: 1px solid black;
+
+}
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
