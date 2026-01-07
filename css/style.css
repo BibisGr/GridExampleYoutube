@@ -1,4 +1,4 @@
-:root{
+:root {
     --background: #1b1b1b;
     --darkGray: #222;
     --lightGray: #5c5c5c;
@@ -6,14 +6,21 @@
     --text: #fff;
     --textInvert: #000;
 }
-body{
+
+body {
     background-color: var(--background);
 }
 
-h1, h2, h3, h4, h5,h6{
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     margin: 0;
     color: var(--redYoutube);
 }
+
 .parent {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -27,26 +34,30 @@ h1, h2, h3, h4, h5,h6{
     grid-column: span 5 / span 5;
     border: 1px solid black;
 }
-nav{
+
+nav {
     display: flex;
     justify-content: space-between;
 }
-.div1 nav .logo{
+
+.div1 nav .logo {
     display: flex;
     align-items: center;
 }
 
-.div1 nav .logo a img{
+.div1 nav .logo a img {
     width: 150px;
     background-color: var(--lightGray);
     padding: 10px;
     border-radius: 10px;
 }
-.div1 nav .search{
+
+.div1 nav .search {
     display: flex;
     align-items: center;
 }
-.div1 nav .search .text{
+
+.div1 nav .search .text {
     background-color: var(--background);
     color: var(--text);
     border: 0.3px solid var(--lightGray);
@@ -55,7 +66,8 @@ nav{
     font-size: 16px;
     padding: 10px;
 }
-.div1 nav .search .button{
+
+.div1 nav .search .button {
     background-color: var(--darkGray);
     border: 0.3px solid var(--lightGray);
     color: var(--text);
@@ -63,7 +75,8 @@ nav{
     padding: 10px;
     border-radius: 20px;
 }
-.div1 nav .search .button2{
+
+.div1 nav .search .button2 {
     background-color: var(--darkGray);
     border: 0.3px solid var(--lightGray);
     color: var(--text);
@@ -72,21 +85,26 @@ nav{
     border-top-right-radius: 20px;
     border-bottom-right-radius: 20px;
 }
-.div1 nav .links{
+
+.div1 nav .links {
     display: flex;
-    justify-content: center ;
+    justify-content: center;
     align-items: center;
 }
 
-.div1 nav .links .link{
+.div1 nav .links .link {
     background-color: var(--darkGray);
     border: 0.3px solid var(--lightGray);
     color: var(--text);
     font-size: 16px;
     padding: 10px;
     border-radius: 20px;
-    margin-right:5px ;
+    margin-right: 5px;
     text-decoration: none;
+}
+
+.div1 nav .linksMod {
+    display: none;
 }
 
 .div2 {
@@ -96,13 +114,29 @@ nav{
     border: 1px solid black;
 }
 
+.div2 aside nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.div2 aside nav a {
+    background-color: var(--darkGray);
+    margin: 5px;
+    padding: 10px;
+    color: var(--text);
+    border-radius: 20px;
+}
+
+.div2 aside nav hr {
+    width: 200px;
+}
+
 .div3 {
     grid-column: span 4 / span 4;
     grid-row: span 3 / span 3;
     grid-column-start: 2;
     grid-row-start: 2;
     border: 1px solid black;
-
 }
 
 .div4 {
@@ -118,33 +152,160 @@ nav{
     grid-column-start: 6;
     grid-row-start: 1;
     border: 1px solid black;
-
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
 }
 
+.div5 .chat-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
-    
+.div5 .chat-section h3 {
+    font-size: 14px;
+    margin: 0 0 10px 0;
+    color: var(--redYoutube);
+}
+
+.div5 .chat-users {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.div5 .user-message {
+    background-color: var(--darkGray);
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.4;
+    border-left: 3px solid var(--redYoutube);
+}
+
+.div5 .user-name {
+    color: var(--redYoutube);
+    font-weight: bold;
+}
+
+.div5 .user-text {
+    color: var(--text);
+}
+
+.div5 .ads-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div5 .ads-section h3 {
+    font-size: 14px;
+    margin: 0;
+    color: var(--redYoutube);
+}
+
+.div5 .ad-box {
+    background-color: var(--darkGray);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.div5 .ad-box:hover {
+    transform: scale(1.05);
+}
+
+.div5 .ad-box img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+.div5 .ad-box p {
+    padding: 8px;
+    margin: 0;
+    font-size: 12px;
+    color: var(--text);
+    text-align: center;
+}
+
+@media (max-width:600px) {
+
+    .parent {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .div1 {
+        grid-column: span 3 / span 3;
+    }
+
+    .div1 nav .search .text {
+        display: none;
+    }
+
+    .div1 nav .logo a img {
+        width: 50px;
+        background-color: var(--lightGray);
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .div1 nav .search {
+        display: none;
+    }
+
+    .div1 nav .links {
+        display: none;
+    }
+
+    .div1 nav .linksMod {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+    }
+    .div1 nav .linksMod a{
+        background-color: var(--lightGray);
+        color: var(--text);
+        padding: 10px;
+        padding-left: 15px;
+        padding-right: 15px;
+        border-radius: 20px;
+        font-size: 16px;
+        text-decoration: none;
+
+    }
+
+    .div3 {
+        grid-column: span 3 / span 3;
+        grid-row: span 3 / span 3;
+        grid-row-start: 2;
+    }
+
+    .div5 {
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-row-start: 5;
+    }
+
+    .div4 {
+        grid-column: span 3 / span 3;
+        grid-row-start: 7;
+    }
+
+    .div2 {
+        display: none;
+    }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        
+}
